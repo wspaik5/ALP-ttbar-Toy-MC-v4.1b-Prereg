@@ -1,0 +1,48 @@
+PASS  evaluation seeds 700-799 (100)
+PASS  calibration seeds 800-849 (50)
+PASS  registered seeds disjoint from earlier 50-699
+PASS  pilot seeds 450-457, 460 are in the excluded set
+PASS  evaluation and calibration disjoint
+PASS  pilot reference ratio from full-precision values
+PASS  norm_up: no negative bin
+PASS  norm_down: no negative bin
+PASS  slope_up: no negative bin
+PASS  slope_down: no negative bin
+PASS  near_to_far: no negative bin
+PASS  far_to_near: no negative bin
+PASS  slope_up: total background conserved
+PASS  slope_down: total background conserved
+PASS  near_to_far: total background conserved
+PASS  far_to_near: total background conserved
+PASS  slope_up: each category total conserved
+PASS  slope_down: each category total conserved
+PASS  norm_up is x1.2 in both categories
+PASS  norm_down is x0.8 in both categories
+PASS  near_to_far moves 20% of near into far per bin
+PASS  slope_up raises high-mass bins relative to low-mass bins
+PASS  floored joint and single totals equal by construction
+PASS  all confirmed -> SUPPORTED
+PASS  C1 refuted when bootstrap upper bound equals 1
+PASS  C1 refuted when point value >= 1
+PASS  C1 refuted -> NOT SUPPORTED even if C2-C4 confirmed
+PASS  C2 refuted at |R - R_pilot| equal to the margin (10-decimal rounding)
+PASS  C2 confirmed just inside the margin
+PASS  C3 refuted if one scenario gives R_cat = 1
+PASS  C4 refuted at R_cat(x=100) = 1
+PASS  C1 confirmed, C4 refuted -> PARTIAL
+PASS  S1 refuted when L1 ratio equals L0 ratio
+PASS  S2 refuted when x=100 upper bound >= 1
+PASS  D1 refuted when released/cut equals 1
+PASS  failed root search at x=100 -> C4 and S2 NOT EVALUABLE, C1 still evaluated
+PASS  a core prediction NOT EVALUABLE -> verdict INDETERMINATE
+PASS  unusable bootstrap (too many failed replicates) -> C1 NOT EVALUABLE
+PASS  at most 10 of 200 bootstrap replicates may fail
+PASS  ratio is None when either UL is None
+PASS  environment versions recorded
+Closure failed: no calibration or evaluation seed is run. Verdict NOT EVALUATED (gate failure).
+PASS  closure failure stops the run before any calibration or evaluation seed
+PASS  gate failure -> every prediction NOT EVALUATED
+PASS  gate failure -> verdict NOT EVALUATED
+PASS  expected_limit raises ValueError on a non-positive background
+
+45 passed, 0 failed

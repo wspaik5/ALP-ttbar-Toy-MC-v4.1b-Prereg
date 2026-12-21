@@ -1,0 +1,31 @@
+{
+ "g0": {
+  "passed": true,
+  "threshold": 9.0,
+  "values": {
+   "single": 0.00625376702876125,
+   "joint": 0.005795755950340886,
+   "released": 0.011956587310020552
+  },
+  "reference": {
+   "single": 0.00625376702876125,
+   "joint": 0.005795755950340886,
+   "released": 0.011956587310020552
+  },
+  "max_rel_deviation": 0.0,
+  "rel_tol": 1e-09
+ },
+ "g0b": {
+  "passed": true,
+  "n_values": 160,
+  "n_mismatches": 0,
+  "max_rel_deviation": 0.0
+ },
+ "runtime_s": 36.3,
+ "environment": {
+  "python": "3.13.18",
+  "numpy": "2.5.3",
+  "scipy": "1.18.1",
+  "platform": "Linux-6.18.44-fc-v3140-x86_64-with-glibc2.39"
+ }
+}
